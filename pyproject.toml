@@ -1,0 +1,27 @@
+[project]
+name = "iot-water-leakage"
+version = "1.0.0"
+description = "Simulated intelligent IoT water leakage detection, localization and isolation system"
+requires-python = ">=3.12"
+dependencies = [
+  "networkx>=3.4",
+  "numpy>=2.0",
+  "streamlit>=1.40",
+  "streamlit-autorefresh>=1.0",
+  "paho-mqtt>=2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+ml = ["scikit-learn>=1.5"]
+
+[project.scripts]
+water-demo = "app.main:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*", "simulation*", "mqtt*"]
+

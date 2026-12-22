@@ -1,0 +1,2 @@
+[console_scripts]
+water-demo = app.main:main
