@@ -1,4 +1,4 @@
-# Intelligent IoT Water Leakage Detection
+# Intelligent IoT Water Leakage Detection.
 
 This project is a **classroom software simulation** of a water-network monitoring
 system. It simulates flow and pressure sensors, looks for leak-like patterns, ranks
